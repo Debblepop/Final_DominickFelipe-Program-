@@ -1,0 +1,580 @@
+fileFormatVersion: 2
+guid: 08aa6bb51ecb5154989726d501aad2e2
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1817146497465044973
+    second: pngtree-old-gold-coin-isloated-on-transparent-background-png-image_15616960_0
+  - first:
+      213: -2479744940764545433
+    second: pngtree-old-gold-coin-isloated-on-transparent-background-png-image_15616960_1
+  - first:
+      213: 7160143827328365239
+    second: pngtree-old-gold-coin-isloated-on-transparent-background-png-image_15616960_2
+  - first:
+      213: 2507599216741465447
+    second: pngtree-old-gold-coin-isloated-on-transparent-background-png-image_15616960_3
+  - first:
+      213: -7308342437246433166
+    second: pngtree-old-gold-coin-isloated-on-transparent-background-png-image_15616960_4
+  - first:
+      213: -7599058438542648071
+    second: pngtree-old-gold-coin-isloated-on-transparent-background-png-image_15616960_5
+  - first:
+      213: 906837463077934349
+    second: pngtree-old-gold-coin-isloated-on-transparent-background-png-image_15616960_6
+  - first:
+      213: -8128070461368389875
+    second: pngtree-old-gold-coin-isloated-on-transparent-background-png-image_15616960_7
+  - first:
+      213: -882350924801791656
+    second: pngtree-old-gold-coin-isloated-on-transparent-background-png-image_15616960_8
+  - first:
+      213: 4106921985519392834
+    second: pngtree-old-gold-coin-isloated-on-transparent-background-png-image_15616960_9
+  - first:
+      213: -7541253594366241437
+    second: pngtree-old-gold-coin-isloated-on-transparent-background-png-image_15616960_10
+  - first:
+      213: 3187260200316317679
+    second: pngtree-old-gold-coin-isloated-on-transparent-background-png-image_15616960_11
+  - first:
+      213: -4581295775229294787
+    second: pngtree-old-gold-coin-isloated-on-transparent-background-png-image_15616960_12
+  - first:
+      213: 2410737741004487373
+    second: pngtree-old-gold-coin-isloated-on-transparent-background-png-image_15616960_13
+  - first:
+      213: -135216771817520200
+    second: pngtree-old-gold-coin-isloated-on-transparent-background-png-image_15616960_14
+  - first:
+      213: -237799535506535519
+    second: pngtree-old-gold-coin-isloated-on-transparent-background-png-image_15616960_15
+  - first:
+      213: -4839668880354404431
+    second: pngtree-old-gold-coin-isloated-on-transparent-background-png-image_15616960_16
+  - first:
+      213: 4028864372583614887
+    second: pngtree-old-gold-coin-isloated-on-transparent-background-png-image_15616960_17
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: pngtree-old-gold-coin-isloated-on-transparent-background-png-image_15616960_0
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 116
+        width: 2379
+        height: 2376
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31030c163e238c6e0800000000000000
+      internalID: -1817146497465044973
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-old-gold-coin-isloated-on-transparent-background-png-image_15616960_1
+      rect:
+        serializedVersion: 2
+        x: 2411
+        y: 2398
+        width: 89
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76e38285d1d269dd0800000000000000
+      internalID: -2479744940764545433
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-old-gold-coin-isloated-on-transparent-background-png-image_15616960_2
+      rect:
+        serializedVersion: 2
+        x: 2473
+        y: 1969
+        width: 27
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b2fc98ffd0fd5360800000000000000
+      internalID: 7160143827328365239
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-old-gold-coin-isloated-on-transparent-background-png-image_15616960_3
+      rect:
+        serializedVersion: 2
+        x: 2412
+        y: 1797
+        width: 88
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76d3ce8a338ccc220800000000000000
+      internalID: 2507599216741465447
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-old-gold-coin-isloated-on-transparent-background-png-image_15616960_4
+      rect:
+        serializedVersion: 2
+        x: 2473
+        y: 1368
+        width: 27
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 278830b464d839a90800000000000000
+      internalID: -7308342437246433166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-old-gold-coin-isloated-on-transparent-background-png-image_15616960_5
+      rect:
+        serializedVersion: 2
+        x: 2411
+        y: 1196
+        width: 89
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9fc1b379c98ba8690800000000000000
+      internalID: -7599058438542648071
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-old-gold-coin-isloated-on-transparent-background-png-image_15616960_6
+      rect:
+        serializedVersion: 2
+        x: 2473
+        y: 767
+        width: 27
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d05d6c73edbb59c00800000000000000
+      internalID: 906837463077934349
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-old-gold-coin-isloated-on-transparent-background-png-image_15616960_7
+      rect:
+        serializedVersion: 2
+        x: 2412
+        y: 595
+        width: 88
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0faac0dafa433f80800000000000000
+      internalID: -8128070461368389875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-old-gold-coin-isloated-on-transparent-background-png-image_15616960_8
+      rect:
+        serializedVersion: 2
+        x: 2473
+        y: 166
+        width: 27
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 859a3ff328241c3f0800000000000000
+      internalID: -882350924801791656
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-old-gold-coin-isloated-on-transparent-background-png-image_15616960_9
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 0
+        width: 94
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 248102359c7bef830800000000000000
+      internalID: 4106921985519392834
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-old-gold-coin-isloated-on-transparent-background-png-image_15616960_10
+      rect:
+        serializedVersion: 2
+        x: 485
+        y: 0
+        width: 35
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36599aaafc5185790800000000000000
+      internalID: -7541253594366241437
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-old-gold-coin-isloated-on-transparent-background-png-image_15616960_11
+      rect:
+        serializedVersion: 2
+        x: 608
+        y: 0
+        width: 94
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fef289ee34c6b3c20800000000000000
+      internalID: 3187260200316317679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-old-gold-coin-isloated-on-transparent-background-png-image_15616960_12
+      rect:
+        serializedVersion: 2
+        x: 1086
+        y: 0
+        width: 35
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d37c572e3c7fb60c0800000000000000
+      internalID: -4581295775229294787
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-old-gold-coin-isloated-on-transparent-background-png-image_15616960_13
+      rect:
+        serializedVersion: 2
+        x: 1209
+        y: 0
+        width: 94
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dca333be339a47120800000000000000
+      internalID: 2410737741004487373
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-old-gold-coin-isloated-on-transparent-background-png-image_15616960_14
+      rect:
+        serializedVersion: 2
+        x: 1687
+        y: 0
+        width: 35
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b3442cff0d9f1ef0800000000000000
+      internalID: -135216771817520200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-old-gold-coin-isloated-on-transparent-background-png-image_15616960_15
+      rect:
+        serializedVersion: 2
+        x: 1810
+        y: 0
+        width: 94
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ab4166159a23bcf0800000000000000
+      internalID: -237799535506535519
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-old-gold-coin-isloated-on-transparent-background-png-image_15616960_16
+      rect:
+        serializedVersion: 2
+        x: 2288
+        y: 0
+        width: 35
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b796f38bca06dcb0800000000000000
+      internalID: -4839668880354404431
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngtree-old-gold-coin-isloated-on-transparent-background-png-image_15616960_17
+      rect:
+        serializedVersion: 2
+        x: 2411
+        y: 0
+        width: 89
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a9c2101dc669e730800000000000000
+      internalID: 4028864372583614887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable: {}
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
